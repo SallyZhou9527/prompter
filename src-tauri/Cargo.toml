@@ -1,0 +1,25 @@
+[package]
+name = "prompter"
+version = "1.0.1"
+description = "Windows voice-assisted teleprompter"
+authors = ["Prompter"]
+edition = "2021"
+
+[lib]
+name = "prompter_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+cpal = "0.15"
+libloading = "0.8"
+quick-xml = "0.38"
+rubato = "0.16"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sherpa-onnx = { version = "1.13.2", default-features = false, features = ["static"] }
+tauri = { version = "2", features = [] }
+tauri-plugin-dialog = "2"
+zip = "4"

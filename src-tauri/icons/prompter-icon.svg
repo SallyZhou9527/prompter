@@ -1,0 +1,43 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="64" y1="42" x2="448" y2="470" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#17232F"/>
+      <stop offset="1" stop-color="#070B0F"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="132" y1="154" x2="380" y2="358" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#21C6B8"/>
+      <stop offset="1" stop-color="#7CE4D0"/>
+    </linearGradient>
+    <filter id="softShadow" x="52" y="54" width="408" height="412" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+      <feOffset dy="14"/>
+      <feGaussianBlur stdDeviation="18"/>
+      <feComposite in2="hardAlpha" operator="out"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.02 0 0 0 0 0.04 0 0 0 0 0.06 0 0 0 0.35 0"/>
+      <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow"/>
+      <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow" result="shape"/>
+    </filter>
+  </defs>
+
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <path d="M104 151C104 129.461 121.461 112 143 112H369C390.539 112 408 129.461 408 151V361C408 382.539 390.539 400 369 400H143C121.461 400 104 382.539 104 361V151Z" fill="#0D151D"/>
+
+  <g filter="url(#softShadow)">
+    <path d="M132 178C132 161.431 145.431 148 162 148H350C366.569 148 380 161.431 380 178V334C380 350.569 366.569 364 350 364H162C145.431 364 132 350.569 132 334V178Z" fill="#F8FAFC"/>
+    <path d="M132 178C132 161.431 145.431 148 162 148H350C366.569 148 380 161.431 380 178V334C380 350.569 366.569 364 350 364H162C145.431 364 132 350.569 132 334V178Z" fill="#101820"/>
+    <path d="M132 178C132 161.431 145.431 148 162 148H350C366.569 148 380 161.431 380 178V334C380 350.569 366.569 364 350 364H162C145.431 364 132 350.569 132 334V178Z" stroke="#263443" stroke-width="8"/>
+  </g>
+
+  <path d="M176 199H336" stroke="#6E7B88" stroke-width="18" stroke-linecap="round"/>
+  <path d="M176 313H304" stroke="#6E7B88" stroke-width="18" stroke-linecap="round"/>
+  <path d="M176 256H336" stroke="#F8FAFC" stroke-width="22" stroke-linecap="round"/>
+  <path d="M154 244C168 226 183 226 197 244C212 263 226 263 241 244C256 226 271 226 286 244C300 263 315 263 329 244C342 228 355 226 368 238" stroke="url(#accent)" stroke-width="12" stroke-linecap="round"/>
+
+  <path d="M95 212C77 233 77 279 95 300" stroke="#21C6B8" stroke-width="18" stroke-linecap="round"/>
+  <path d="M417 212C435 233 435 279 417 300" stroke="#21C6B8" stroke-width="18" stroke-linecap="round"/>
+  <path d="M67 180C34 219 34 293 67 332" stroke="#F8FAFC" stroke-opacity="0.34" stroke-width="16" stroke-linecap="round"/>
+  <path d="M445 180C478 219 478 293 445 332" stroke="#F8FAFC" stroke-opacity="0.34" stroke-width="16" stroke-linecap="round"/>
+
+  <circle cx="352" cy="312" r="18" fill="url(#accent)"/>
+</svg>

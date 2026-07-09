@@ -1,0 +1,37 @@
+# Dependencies
+node_modules/
+
+# Frontend build output
+dist/
+
+# Tauri and Rust build output
+src-tauri/target/
+
+# Local speech models and native runtimes
+models/
+
+# Historical local snapshots and packaged binaries
+snapshots/
+
+# Local runtime logs
+*.log
+prompter-debug.log
+
+# Local environment and secrets
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+
+# Editor and OS files
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Temporary extraction directories
+**/_runtime_extract/

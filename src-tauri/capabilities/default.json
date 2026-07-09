@@ -1,0 +1,7 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "default",
+  "description": "Default app permissions",
+  "windows": ["main", "caption"],
+  "permissions": ["core:default", "dialog:default", "dialog:allow-open"]
+}
